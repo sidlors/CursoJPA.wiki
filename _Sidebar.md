@@ -3,28 +3,28 @@ Curso JPA
 * [Modulo1](Module1)
 * [Modulo2](Module2)
 
-###Overview of the Java Persistence API
+Overview of the Java Persistence API
 
-###Introducing the Auction Application
+Introducing the Auction Application
 
-###Java Persistence API Entities
+Java Persistence API Entities
 
-###Understanding the Entity Manager
+Understanding the Entity Manager
 
-###Modeling Entity Relationships
+Modeling Entity Relationships
 
-###Entity Inheritance and Object-Relational Mapping
+Entity Inheritance and Object-Relational Mapping
 
-###Persisting Enums and Collections
+Persisting Enums and Collections
 
-###Introduction to Querying
+Introduction to Querying
 
-###Using the Java Persistence API Query Language
+Using the Java Persistence API Query Language
 
-###Using the Java Persistence API Criteria API
+Using the Java Persistence API Criteria API
 
-###Using the Java Persistence API in a Container
+Using the Java Persistence API in a Container
 
-###Implementing Transactions and Locking
+Implementing Transactions and Locking
 
-###Advanced Java Persistence API Concepts
+Advanced Java Persistence API Concepts
