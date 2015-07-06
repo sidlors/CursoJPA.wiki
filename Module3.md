@@ -1,3 +1,11 @@
+###Understanding the Entity Manager
+
+1. Describe the relationship between an entity manager, a persistence context, and a persistence unit
+1. Describe the difference between a container-managed entity manager and an application-managed entity manager
+1. Describe the entity life cycle
+
+
+
 ##1. EntityManager
 
 Casi toda la interacción con JPA se hace a través del EntityManager. Para obtener una instancia de un EntityManager, tenemos que crear una instancia de la EntityManagerFactory. Normalmente sólo necesitamos una EntityManagerFactory por  "unidad de persistencia" por aplicación. Una unidad de persistencia es un conjunto de clases de la JPA que se gestiona junto con la configuración de base de datos en un archivo llamado persistence.xml
