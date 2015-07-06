@@ -7,11 +7,7 @@
 1. Describe the basics of Object Relational Mapping (ORM)
 1. Define the key concepts of the Java Persistence API (entity, entity manager, and persistence unit)
 
-###Introducing the Auction Application
 
-1. Describe the auction application
-1. Define the domain objects of the auction application
-1. Describe the implementation model for the auction system
 
 ###Java Persistence API Entities
 
