@@ -9,11 +9,6 @@
 
 
 
-###Java Persistence API Entities
-
-1. Describe the difference between objects and entities
-1. Describe the difference between persistent fields and properties
-1. Identify and use common Java Persistence API annotations, such as @Entity, @Id, @Table, and @Column
 
 ###Understanding the Entity Manager
 
