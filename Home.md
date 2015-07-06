@@ -1,6 +1,5 @@
 #¡Bienvenido a la wiki del CursoJPA!
 
-##Temario JPA
 
 ###Overview of the Java Persistence API
 
