@@ -4,91 +4,92 @@
 
 ###Overview of the Java Persistence API
 
-Describe the basics of Object Relational Mapping (ORM)
-Define the key concepts of the Java Persistence API (entity, entity manager, and persistence unit)
+1. Describe the basics of Object Relational Mapping (ORM)
+1. Define the key concepts of the Java Persistence API (entity, entity manager, and persistence unit)
 
 ###Introducing the Auction Application
 
-Describe the auction application
-Define the domain objects of the auction application
-Describe the implementation model for the auction system
+1. Describe the auction application
+1. Define the domain objects of the auction application
+1. Describe the implementation model for the auction system
 
 ###Java Persistence API Entities
 
-Describe the difference between objects and entities
-Describe the difference between persistent fields and properties
-Identify and use common Java Persistence API annotations, such as @Entity, @Id, @Table, and @Column
+1. Describe the difference between objects and entities
+1. Describe the difference between persistent fields and properties
+1. Identify and use common Java Persistence API annotations, such as @Entity, @Id, @Table, and @Column
 
 ###Understanding the Entity Manager
 
-Describe the relationship between an entity manager, a persistence context, and a persistence unit
-Describe the difference between a container-managed entity manager and an application-managed entity manager
-Describe the entity life cycle
+1. Describe the relationship between an entity manager, a persistence context, and a persistence unit
+1. Describe the difference between a container-managed entity manager and an application-managed entity manager
+1. Describe the entity life cycle
 
 ###Modeling Entity Relationships
 
-Examine association relationships in the data and object models
-Use relationship properties to define associations
-Implement one-to-one unidirectional associations
-Implement one-to-one bidirectional associations
-Implement many-to-one/one-to-many bidirectional associations
-Implement many-to-many bidirectional associations
-Implement many-to-many unidirectional associations
-Examine fetch and cascade mode settings
+1. Examine association relationships in the data and object models
+1. Use relationship properties to define associations
+1. Implement one-to-one unidirectional associations
+1. Implement one-to-one bidirectional associations
+1. Implement many-to-one/one-to-many bidirectional associations
+1. Implement many-to-many bidirectional associations
+1. Implement many-to-many unidirectional associations
+1. Examine fetch and cascade mode settings
 
 ###Entity Inheritance and Object-Relational Mapping
 
-Examine entity inheritance
-Examining object/relational inheritance hierarchy mapping strategies
-Inherit from an entity class
-Inherit using a mapped superclass
-Inherit from a non-entity class
-Examine inheritance mapping strategies
-Use an embeddable class
+1. Examine entity inheritance
+1. Examining object/relational inheritance hierarchy mapping strategies
+1. Inherit from an entity class
+1. Inherit using a mapped superclass
+1. Inherit from a non-entity class
+1. Examine inheritance mapping strategies
+1. Use an embeddable class
 
 ###Persisting Enums and Collections
 
-Persist entities that contain enums with @Enumerated
-Persist entities that contain lists with @ElementCollection
-Persist entities that contain maps with @ElementCollection
+1. Persist entities that contain enums with @Enumerated
+1. Persist entities that contain lists with @ElementCollection
+1. Persist entities that contain maps with @ElementCollection
 
 ###Introduction to Querying
 
-Find an Entity by its primary key
-Understand basic Java Persistence API query language queries
-Understand native SQL queries
-Understand basic Criteria API queries
+1. Find an Entity by its primary key
+1. Understand basic Java Persistence API query language queries
+1. Understand native SQL queries
+1. Understand basic Criteria API queries
 
 ###Using the Java Persistence API Query Language
 
-Examine the Java Persistence API query language
-Create and use the SELECT statement
-Create and use the UPDATE statement
-Create and use the DELETE statement
+1. Examine the Java Persistence API query language
+1. Create and use the SELECT statement
+1. Create and use the UPDATE statement
+1. Create and use the DELETE statement
 
 ###Using the Java Persistence API Criteria API
 
-Contrast queries that use the Criteria API with queries that use the Java Persistence query language
-Describe the metamodel object approach to querying
-Create Criteria API queries
+1. Contrast queries that use the Criteria API with queries that use the Java Persistence query language
+1. Describe the metamodel object approach to querying
+1. Create Criteria API queries
 
 ###Using the Java Persistence API in a Container
 
-Use the Java Persistence API from a servlet
-Use the Java Persistence API from a stateless session bean
-Implementing Transactions and Locking
+1. Use the Java Persistence API from a servlet
+1. Use the Java Persistence API from a stateless session bean
 
-Describe the transaction demarcation management
-Implement container-managed transactions (CMT)
-Interact programmatically with an ongoing CMT transaction
-Implement bean-managed transactions (BMT)
-Apply transactions to the Java Persistence API
+###Implementing Transactions and Locking
+
+1. Describe the transaction demarcation management
+1. Implement container-managed transactions (CMT)
+1. Interact programmatically with an ongoing CMT transaction
+1. Implement bean-managed transactions (BMT)
+1. Apply transactions to the Java Persistence API
 
 ###Advanced Java Persistence API Concepts
 
-Specify composite primary keys
-Override mappings with the @AttributeOverride and @AssociationOverride annotations
-Understand entity listeners and callback methods
+1. Specify composite primary keys
+1. Override mappings with the @AttributeOverride and @AssociationOverride annotations
+1. Understand entity listeners and callback methods
 
 
 ##0.Presentacion
