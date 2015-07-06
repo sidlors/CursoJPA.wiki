@@ -9,13 +9,6 @@
 
 
 
-
-###Understanding the Entity Manager
-
-1. Describe the relationship between an entity manager, a persistence context, and a persistence unit
-1. Describe the difference between a container-managed entity manager and an application-managed entity manager
-1. Describe the entity life cycle
-
 ###Modeling Entity Relationships
 
 1. Examine association relationships in the data and object models
