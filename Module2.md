@@ -1,3 +1,10 @@
+###Java Persistence API Entities
+
+1. Describe the difference between objects and entities
+1. Describe the difference between persistent fields and properties
+1. Identify and use common Java Persistence API annotations, such as @Entity, @Id, @Table, and @Column
+
+
 ##2. En persistence.xml 
 
 Se informa al proveedor de JPA sobre la base de datos que queremos utilizar. Esto se hace mediante la especificación del controlador JDBC que Hibernate debe utilizar. Como queremos usar la base de datos [H2](www.h2database.com), la propiedad **connection.driver_class** se establece en el valor org.h2.Driver.
