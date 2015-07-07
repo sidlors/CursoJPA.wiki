@@ -27,7 +27,7 @@ Hay muchas herramientas ORM código abierto, incluyendo
 
 * [Hibernate](http://hibernate.org/orm/documentation/)
 * [iBATIS/MyBatis SQL Maps](http://ibatis.apache.org/)
-* Java Ultra-Lite Persistence.(http://julp.sourceforge.net/)
+* [Java Ultra-Lite Persistence](http://julp.sourceforge.net/)
 
 La mayoría de estas herramientas son frameworks de persistencia que proporcionan una capa de abstracción entre la aplicación Java y la base de datos. Un framework persistencia mapea los objetos en el dominio de aplicación a los datos que necesita ser mantenido en una base de datos.
 
