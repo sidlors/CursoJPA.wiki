@@ -9,7 +9,12 @@
 
 ###2.1 Diferencia entre los objetos y entidades
 
-Entidades(Entity)
+Objetos:
+
+¿¿¿???
+
+
+Entidades (Entities):
 
 Una entidad puede ser considerado como un objeto de dominio persistencia de peso ligero. Una entidad define una tabla en una base de datos relacional y cada instancia de la entidad corresponde a una fila en esa tabla. Una entidad se refiere a una colección lógica de los datos que se pueden almacenar o se recupera como un todo. Por ejemplo, en una aplicación de banca, el Cliente y la cuenta bancaria pueden ser tratados como entidades. Nombre del cliente, dirección del cliente, etc se puede lógicamente agrupadas para representar una entidad cliente. De igual número de cuenta, saldo total etc puede ser lógicamente agruparse bajo entidad CuentaBancaria. 
 
