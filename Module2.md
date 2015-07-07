@@ -1,4 +1,4 @@
-###2Java Persistence API Entities
+###2 Java Persistence API Entities
 
 1. Describe the difference between objects and entities
 1. Describe the difference between persistent fields and properties
