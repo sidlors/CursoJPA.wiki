@@ -1,4 +1,4 @@
-#¡Bienvenido a la wiki del CursoJPA!
+#¡Bienvenido a la wiki del Curso JPA!
 
 
 ###Overview of the Java Persistence API
