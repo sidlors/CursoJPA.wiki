@@ -7,12 +7,6 @@
 1. Define the key concepts of the Java Persistence API (entity, entity manager, and persistence unit)
 
 
-###Persisting Enums and Collections
-
-1. Persist entities that contain enums with @Enumerated
-1. Persist entities that contain lists with @ElementCollection
-1. Persist entities that contain maps with @ElementCollection
-
 ###Introduction to Querying
 
 1. Find an Entity by its primary key
