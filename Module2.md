@@ -5,12 +5,11 @@
 1. Identify and use common Java Persistence API annotations, such as @Entity, @Id, @Table, and @Column
 
 
-###2.1
+###2.1 diferencia entre los objetos y entidades
 
-###2.2
+###2.2 diferencia entre los campos y propiedades persistentes
 
-
-###2.3
+###2.3 Identificar y usar comunes anotaciones Java Persistence API
 
 JPA utiliza muchas interfaces y tipos de anotaciones definidas en el paquete javax.persistence. JPA utiliza clases de entidad que se asignan a las tablas en la base de datos. Estas clases de entidad se definen mediante las anotaciones JPA. muestra la clase de entidad llamada Empleado que se corresponde con la tabla EMPLOYEE en la base de datos de aplicaciones de ejemplo.
 
