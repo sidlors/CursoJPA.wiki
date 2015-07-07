@@ -5,7 +5,7 @@
 1. Create Criteria API queries
 
 
-##8. Criteria API
+##9. Criteria API
 
 Until now we have used the Java Persistence Query Language (JPQL) to issue queries to the database. An alternative to the JPQL is the "Criteria API". This API provides a pure Java method based API to construct a query.
 
