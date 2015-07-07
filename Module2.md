@@ -5,20 +5,32 @@
 1. Identify and use common Java Persistence API annotations, such as @Entity, @Id, @Table, and @Column
 
 
-###2.1 diferencia entre los objetos y entidades
+###2.1 Diferencia entre los objetos y entidades
 
-###2.2 diferencia entre los campos y propiedades persistentes
+Entidades: 
+
+Una entidad puede ser considerado como un objeto de dominio persistencia de peso ligero. Una entidad define una tabla en una base de datos relacional y cada instancia de la entidad corresponde a una fila en esa tabla. Una entidad se refiere a una colección lógica de los datos que se pueden almacenar o se recupera como un todo. Por ejemplo, en una aplicación de banca, el Cliente y la cuenta bancaria pueden ser tratados como entidades. Nombre del cliente, dirección del cliente, etc se puede lógicamente agrupadas para representar una entidad cliente. De igual número de cuenta, saldo total etc puede ser lógicamente agruparse bajo entidad CuentaBancaria. 
+
+###2.2 Diferencia entre los campos y propiedades persistentes
+
+Persistencia de campos o propiedades define el estado persistente de una entidad. Para asignar las entidades y su relación con los datos en la base de datos relacional estas entidades utilizan el mapeo objeto-relacional.
+
+**Persistence Fields**: La Persistencia accede a las variables de instancia de la clase de entidad directamente en tiempo de ejecución, si la clase de entidad utiliza campos de persistencia es necesario aplicar la anotacion de objeto/relacional de las variables de instancia.
+
+**Persistent Properties**: Entity must follow the method conventions of JavaBeans components while using the persistent properties. JavaBeans-style properties use getter and setter methods that are used after the entity class's instance variable names. There is a getter and a setter method for each persistence property. In case of a boolean property you may use isProperty instead of getProperty. Lets take an example to clarify this:
 
 ###2.3 Identificar y usar comunes anotaciones Java Persistence API
 
 JPA utiliza muchas interfaces y tipos de anotaciones definidas en el paquete javax.persistence. JPA utiliza clases de entidad que se asignan a las tablas en la base de datos. Estas clases de entidad se definen mediante las anotaciones JPA. muestra la clase de entidad llamada Empleado que se corresponde con la tabla EMPLOYEE en la base de datos de aplicaciones de ejemplo.
 
-Employee entity class
+Clase Employee entity:
 
 ```java
 @Entity
 @Table(name = "employee")
-@NamedQueries({@NamedQuery(name = "Employee.findByEmpId", query = "SELECT e FROM Employee e WHERE e.empId = :empId"), @NamedQuery(name = "Employee.findByEmpFirstname", query = "SELECT e FROM Employee e WHERE e.empFirstname = :empFirstname"), @NamedQuery(name = "Employee.findByEmpLastname", query = "SELECT e FROM Employee e WHERE e.empLastname = :empLastname")})
+@NamedQueries(
+{@NamedQuery(name = "Employee.findByEmpId", query = "SELECT e FROM Employee e WHERE e.empId = :empId"),      @NamedQuery(name = "Employee.findByEmpFirstname", query = "SELECT e FROM Employee e WHERE e.empFirstname = :empFirstname"), 
+@NamedQuery(name = "Employee.findByEmpLastname", query = "SELECT e FROM Employee e WHERE e.empLastname = :empLastname")})
 public class Employee implements Serializable {
         @Id
       @Column(name = "emp_id", nullable = false)
@@ -55,23 +67,35 @@ public Integer getEmpId() {
 public void setEmpLastname(String empLastname) {
         this.empLastname = empLastname;
 }
-   /****
+/****
 *override equals, hashcode and toString methods
 *using @Override annotation
 ******/
 ```
 
-Las características de una clase de entidad son los siguientes:
+Las clases de entidad deben cumplir lo siguiente:
 
-
-* La clase de entidad está anotado utilizando la anotación javax.persistence.Entity (Entity).
+* La clase de entidad debe estar anotada utilizando la anotación @Entity(javax.persistence.Entity).
 * Se debe tener un constructor sin argumentos público o protegido, y también puede contener otros constructores.
 * No se puede declarar final.
 * Clases de entidad pueden extenderse desde otras entidades y clases no entidad, así; lo contrario también es posible.
 * No pueden tener variables de instancia públicas. Los miembros de la clase deben ser expuestas utilizando sólo métodos getter y setter públicos, siguiendo el estilo JavaBean.
-
 * Clases de entidad, siendo POJOs, en general, es necesario que no implementan las interfaces especiales. Sin embargo, si se van a pasar como argumentos en la red, entonces deben implementar la interfaz Serializable.
 
+###@Table
+
+La anotación @Table (javax.persistence.Table) especifica el nombre de la tabla a la que se asigna esta instancia de la entidad. 
+
+Los miembros de la clase pueden ser tipos primitivos de Java, envoltorios(wrappers) de primitivos Java, tipos enumerados, o incluso otras clases anidadas. 
+
+
+###@Column
+
+Se especifica la asignación a cada columna de la tabla mediante la anotación @Column javax.persistence.Column. Esta asignación se puede utilizar con campos persistentes, en cuyo caso la entidad utiliza campos persistentes también, o con métodos de captador / definidor, en cuyo caso la entidad utiliza propiedades persistentes. Sin embargo, la misma convención se debe seguir para una clase de entidad en particular. 
+
+###@Transient
+
+Además, los campos que están anotados mediante la anotación @Transient (javax.persistence.Transient) no serán persistieron en la base de datos.
 
 ##2.3 En persistence.xml 
 
