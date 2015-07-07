@@ -6,7 +6,7 @@
 
 
 
-En este curso vamos a través de diferentes aspectos del framework y desarrollaremos una sencilla aplicación Java SE que almacena y recupera datos desde una base de datos relacional. Usaremos las siguientes bibliotecas/entornos:
+En este curso vamos a andar a través de diferentes aspectos de JPA y desarrollaremos una sencilla aplicación **Java SE** que almacena y recupera datos desde una base relacional. Usaremos las siguientes bibliotecas/entornos:
 
 * maven >= 3.0 como tool de Build
 * JPA 2.0 contenida en en Java Enterprise Edition (JEE) 6.0
@@ -64,40 +64,4 @@ The libraries our implementation depends on are added to the dependencies sectio
 ```
 
 Para tener una mejor visión de conjunto de las versiones separadas, definimos cada versión como una propiedad Maven y referencia más adelante en la sección de dependencias.
-
-###0.2.EntityManager and Persistence Unit
-
-Ahora empezamos a implementar nuestra primera funcionalidad JPA. Vamos a empezar con una clase simple que proporciona un método run() que se invoca en el método principal de la aplicación:
-
-```java
-public class Main {
-    private static final Logger LOGGER = Logger.getLogger("JPA");
-    public static void main(String[] args) {
-        Main main = new Main();
-        main.run();
-    }
-
-
-    public void run() {
-        EntityManagerFactory factory = null;
-        EntityManager entityManager = null;
-        try {
-            factory = Persistence.createEntityManagerFactory("PersistenceUnit");
-            entityManager = factory.createEntityManager();
-            persistPerson(entityManager);
-        } catch (Exception e) {
-            LOGGER.log(Level.SEVERE, e.getMessage(), e);
-            e.printStackTrace();
-        } finally {
-            if (entityManager != null) {
-                entityManager.close();
-            }
-            if (factory != null) {
-                factory.close();
-            }
-        }
-    }
-    ...
-
-```
 
