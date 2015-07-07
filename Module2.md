@@ -1,15 +1,15 @@
-#2 Java Persistence API Entities
+##2 Java Persistence API Entities
 
-Objetivos:
+###Objetivos:
 
 1. Describe the difference between objects and entities
 1. Describe the difference between persistent fields and properties
 1. Identify and use common Java Persistence API annotations, such as @Entity, @Id, @Table, and @Column
 
 
-##2.1 Diferencia entre los objetos y entidades
+###2.1 Diferencia entre los objetos y entidades
 
-###2.1.1 Entidades(Entity)
+Entidades(Entity)
 
 Una entidad puede ser considerado como un objeto de dominio persistencia de peso ligero. Una entidad define una tabla en una base de datos relacional y cada instancia de la entidad corresponde a una fila en esa tabla. Una entidad se refiere a una colección lógica de los datos que se pueden almacenar o se recupera como un todo. Por ejemplo, en una aplicación de banca, el Cliente y la cuenta bancaria pueden ser tratados como entidades. Nombre del cliente, dirección del cliente, etc se puede lógicamente agrupadas para representar una entidad cliente. De igual número de cuenta, saldo total etc puede ser lógicamente agruparse bajo entidad CuentaBancaria. 
 
@@ -25,11 +25,10 @@ Las clases de entidad deben cumplir lo siguiente:
 
 ###2.2 Diferencia entre los campos y propiedades persistentes
 
-Persistencia de campos o propiedades define el estado persistente de una entidad. Para asignar las entidades y su relación con los datos en la base de datos relacional estas entidades utilizan el mapeo objeto-relacional.
-
 **Persistence Fields**: La Persistencia accede a las variables de instancia de la clase de entidad directamente en tiempo de ejecución, si la clase de entidad utiliza campos de persistencia es necesario aplicar la anotacion de objeto/relacional de las variables de instancia.
 
-**Persistent Properties**: Entity must follow the method conventions of JavaBeans components while using the persistent properties. JavaBeans-style properties use getter and setter methods that are used after the entity class's instance variable names. There is a getter and a setter method for each persistence property. In case of a boolean property you may use isProperty instead of getProperty. Lets take an example to clarify this:
+**Persistent Properties**: La clase Entidad debe seguir las convenciones de los métodos JavaBeans, es decir las propiedades de la clase deben tener sus métodos getters y settters respecticamente, en caso de una propiedad booleana puede usar la propiedad en lugar de getProperty.
+
 
 ###2.3 Identificar y usar comunes anotaciones Java Persistence API
 
