@@ -1,21 +1,22 @@
 ###Introduction to Querying
 
-1. Find an Entity by its primary key
-1. Understand basic Java Persistence API query language queries
-1. Understand native SQL queries
-1. Understand basic Criteria API queries
+1. Encontrar una entidad por su llave primaria
+1. Entender los queries basicos de Java Persistence API query language(JPQL)
+1. Entender los native SQL queries
+1. Entendor los queries basicos de Criteria API
 
 
-###7.2 Understand basic Java Persistence API query language queries
+###7.1 Encontrar una entidad por su llave primaria
 
+###7.2 Entender los queries basicos de Java Persistence API query language(JPQL)
 
 Java Persistence query language (en adelante JPQL) define las consultas de las entities y su estado persistente. El lenguaje de consulta le permite escribir consultas portátiles que funcionan independientemente DBMS. 
 
-El lenguaje de consulta utiliza los esquemas de persistencia abstractas de entidades, incluidas sus relaciones, por su modelo de datos y define los operadores y expresiones basadas en este modelo de datos.
+El lenguaje de consulta utiliza los esquemas abstractos de persistencia de entidades, incluidas sus relaciones, de su modelo de datos y define los operadores y expresiones basadas en este modelo de datos.
 
-El alcance de una consulta abarca los esquemas abstractos de entidades relacionadas que están empaquetados en la misma unidad de persistencia. El lenguaje de consulta utiliza una sintaxis similar a SQL para seleccionar objetos o valores basados en la entidad abstracta tipos de esquema y las relaciones entre ellos. 
+El lenguaje de consulta utiliza una sintaxis similar a SQL para seleccionar objetos o valores basados en la entidad abstracta tipos de esquema y las relaciones entre ellos. 
 
-Los métodos EntityManager.createQuery y EntityManager.createNamedQuery se utilizan para consultar el almacén de datos mediante el uso de consultas en lenguaje de consulta de Java Persistence.
+Los métodos EntityManager.createQuery y EntityManager.createNamedQuery se utilizan para consultar el almacén de datos mediante el uso de JPQL.
 
 ```java
 public List findWithName(String name) {
@@ -27,22 +28,6 @@ return em.createQuery(
 }
 ```
 
-
-The Java Persistence query language defines queries for entities and their persistent state. The query language allows you to write portable queries that work regardless of the underlying data store.
-
-The query language uses the abstract persistence schemas of entities, including their relationships, for its data model and defines operators and expressions based on this data model. The scope of a query spans the abstract schemas of related entities that are packaged in the same persistence unit. The query language uses an SQL-like syntax to select objects or values based on entity abstract schema types and relationships among them.
-
-The EntityManager.createQuery and EntityManager.createNamedQuery methods are used to query the datastore by using Java Persistence query language queries.
-
-The createQuery method is used to create dynamic queries, which are queries defined directly within an application’s business logic:
-
-public List findWithName(String name) {
-return em.createQuery(
-    "SELECT c FROM Customer c WHERE c.name LIKE :custName")
-    .setParameter("custName", name)
-    .setMaxResults(10)
-    .getResultList();
-}
 
 El método createNamedQuery se utiliza para crear consultas estáticas, o consultas que se definen en los metadatos mediante el uso de la anotación @NamedQuery (javax.persistence.NamedQuery). El elemento NamedQuery especifica el nombre de la consulta que se utilizará con el método createNamedQuery. El elemento de consulta NamedQuery es la consulta:
 ```java
