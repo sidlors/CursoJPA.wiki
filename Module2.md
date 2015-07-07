@@ -1,15 +1,27 @@
-###2 Java Persistence API Entities
+#2 Java Persistence API Entities
+
+Objetivos:
 
 1. Describe the difference between objects and entities
 1. Describe the difference between persistent fields and properties
 1. Identify and use common Java Persistence API annotations, such as @Entity, @Id, @Table, and @Column
 
 
-###2.1 Diferencia entre los objetos y entidades
+##2.1 Diferencia entre los objetos y entidades
 
-Entidades: 
+###2.1.1 Entidades(Entity)
 
 Una entidad puede ser considerado como un objeto de dominio persistencia de peso ligero. Una entidad define una tabla en una base de datos relacional y cada instancia de la entidad corresponde a una fila en esa tabla. Una entidad se refiere a una colección lógica de los datos que se pueden almacenar o se recupera como un todo. Por ejemplo, en una aplicación de banca, el Cliente y la cuenta bancaria pueden ser tratados como entidades. Nombre del cliente, dirección del cliente, etc se puede lógicamente agrupadas para representar una entidad cliente. De igual número de cuenta, saldo total etc puede ser lógicamente agruparse bajo entidad CuentaBancaria. 
+
+Las clases de entidad deben cumplir lo siguiente:
+
+* La clase de entidad debe estar anotada utilizando la anotación @Entity(javax.persistence.Entity).
+* Se debe tener un constructor sin argumentos público o protegido, y también puede contener otros constructores.
+* No se puede declarar final.
+* Clases de entidad pueden extenderse desde otras entidades y clases no entidad, así; lo contrario también es posible.
+* No pueden tener variables de instancia públicas. Los miembros de la clase deben ser expuestas utilizando sólo métodos getter y setter públicos, siguiendo el estilo JavaBean.
+* Clases de entidad, siendo POJOs, en general, es necesario que no implementan las interfaces especiales. Sin embargo, si se van a pasar como argumentos en la red, entonces deben implementar la interfaz Serializable.
+
 
 ###2.2 Diferencia entre los campos y propiedades persistentes
 
@@ -72,16 +84,6 @@ public void setEmpLastname(String empLastname) {
 *using @Override annotation
 ******/
 ```
-
-Las clases de entidad deben cumplir lo siguiente:
-
-* La clase de entidad debe estar anotada utilizando la anotación @Entity(javax.persistence.Entity).
-* Se debe tener un constructor sin argumentos público o protegido, y también puede contener otros constructores.
-* No se puede declarar final.
-* Clases de entidad pueden extenderse desde otras entidades y clases no entidad, así; lo contrario también es posible.
-* No pueden tener variables de instancia públicas. Los miembros de la clase deben ser expuestas utilizando sólo métodos getter y setter públicos, siguiendo el estilo JavaBean.
-* Clases de entidad, siendo POJOs, en general, es necesario que no implementan las interfaces especiales. Sin embargo, si se van a pasar como argumentos en la red, entonces deben implementar la interfaz Serializable.
-
 ###@Table
 
 La anotación @Table (javax.persistence.Table) especifica el nombre de la tabla a la que se asigna esta instancia de la entidad. 
