@@ -14,7 +14,7 @@ En este curso vamos a andar a través de diferentes aspectos de JPA y desarrolla
 * H2 como base relacional version 1.3.176
 
 
-###0.1.Configuracion del Proyecto
+###1.1 Configuración del Proyecto
 
 Como primer paso vamos a crear un proyecto simple maven desde linea de comandos:
 
@@ -64,4 +64,3 @@ The libraries our implementation depends on are added to the dependencies sectio
 ```
 
 Para tener una mejor visión de conjunto de las versiones separadas, definimos cada versión como una propiedad Maven y referencia más adelante en la sección de dependencias.
-
