@@ -6,13 +6,6 @@
 1. Describe the basics of Object Relational Mapping (ORM)
 1. Define the key concepts of the Java Persistence API (entity, entity manager, and persistence unit)
 
-###Implementing Transactions and Locking
-
-1. Describe the transaction demarcation management
-1. Implement container-managed transactions (CMT)
-1. Interact programmatically with an ongoing CMT transaction
-1. Implement bean-managed transactions (BMT)
-1. Apply transactions to the Java Persistence API
 
 ###Advanced Java Persistence API Concepts
 
