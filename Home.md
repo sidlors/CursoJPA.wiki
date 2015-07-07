@@ -11,7 +11,7 @@ ________________________________________________________________________________
 
 ###1.1 Lo básico en el ORM (Object Relational Mapping)
 
-
+![](http://snag.gy/5yCYV.jpg)
 
 
 
