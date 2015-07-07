@@ -7,13 +7,6 @@
 1. Define the key concepts of the Java Persistence API (entity, entity manager, and persistence unit)
 
 
-
-###Using the Java Persistence API Criteria API
-
-1. Contrast queries that use the Criteria API with queries that use the Java Persistence query language
-1. Describe the metamodel object approach to querying
-1. Create Criteria API queries
-
 ###Using the Java Persistence API in a Container
 
 1. Use the Java Persistence API from a servlet
