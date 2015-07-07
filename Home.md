@@ -6,12 +6,6 @@
 1. Describe the basics of Object Relational Mapping (ORM)
 1. Define the key concepts of the Java Persistence API (entity, entity manager, and persistence unit)
 
-
-###Using the Java Persistence API in a Container
-
-1. Use the Java Persistence API from a servlet
-1. Use the Java Persistence API from a stateless session bean
-
 ###Implementing Transactions and Locking
 
 1. Describe the transaction demarcation management
