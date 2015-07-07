@@ -7,12 +7,6 @@
 1. Define the key concepts of the Java Persistence API (entity, entity manager, and persistence unit)
 
 
-###Using the Java Persistence API Query Language
-
-1. Examine the Java Persistence API query language
-1. Create and use the SELECT statement
-1. Create and use the UPDATE statement
-1. Create and use the DELETE statement
 
 ###Using the Java Persistence API Criteria API
 
