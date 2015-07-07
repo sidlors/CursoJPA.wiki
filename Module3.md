@@ -6,10 +6,54 @@
 
 
 
-##1. EntityManager
+##3.1. EntityManager
 
-Casi toda la interacción con JPA se hace a través del EntityManager. Para obtener una instancia de un EntityManager, tenemos que crear una instancia de la EntityManagerFactory. Normalmente sólo necesitamos una EntityManagerFactory por  "unidad de persistencia" por aplicación. Una unidad de persistencia es un conjunto de clases de la JPA que se gestiona junto con la configuración de base de datos en un archivo llamado persistence.xml
+El ciclo de vida de las entidades JPA es administrado por EntityManager, que es una instancia de la clase javax.persistence.EntityManager. Casi toda la interacción con JPA se hace a través del EntityManager. Cada uno de dichos EntityManager es asociado con un contexto de persistencia.
 
+Una **unidad de persistencia** es un conjunto de clases de la JPA que se gestiona junto con la configuración de base de datos en un archivo llamado **persistence.xml**.
+
+Este contexto puede ser propagado ya sea a través de todos los componentes de la aplicación o gestionados por la aplicación. El EntityManager se puede crear en la aplicación utilizando un EntityManagerFactory.
+
+Para obtener una instancia de un EntityManager, tenemos que crear una instancia de la EntityManagerFactory. Normalmente sólo necesitamos una EntityManagerFactory por "unidad de persistencia" por aplicación.
+
+
+```java
+public class Main {
+  private EntityManagerFactory emf;
+  private EntityManager em;
+  private String PERSISTENCE_UNIT_NAME = "EmployeePU";
+  public static void main(String[] args) {
+      try      {
+          Main main = new Main();
+          main.initEntityManager();
+          main.create();
+          System.out.println("Employee successfully added");
+          main.closeEntityManager();
+      }
+      catch(Exception ex)      {
+          System.out.println("Error in adding employee");
+          ex.printStackTrace();
+      }
+  }
+ private void initEntityManager()  {
+ emf = Persistence.createEntityManagerFactory(PERSISTENCE_UNIT_NAME);
+         em = emf.createEntityManager();
+  }
+  private void closeEntityManager()   {
+      em.close();    emf.close(); }
+ private void create() {
+      em.getTransaction().begin();
+      Employee employee=new Employee(100);
+      employee.setEmpFirstname("bob");
+      employee.setEmpLastname("smith");
+      em.persist(employee);
+      em.getTransaction().commit();
+    }
+}
+```
+
+
+Un archivo Persistence.xml configura n numero de Entidades de persistencia en una Unidad de persistencia(en este ejemplo se llama "PersistenceUnit") de la siguiente forma:
 
 ```xml
 <persistence xmlns="http://java.sun.com/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://java.sun.com/xml/ns/persistence http://java.sun.com/xml/ns/persistence/persistence_1_0.xsd" version="1.0">
