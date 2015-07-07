@@ -7,12 +7,6 @@
 1. Define the key concepts of the Java Persistence API (entity, entity manager, and persistence unit)
 
 
-###Advanced Java Persistence API Concepts
-
-1. Specify composite primary keys
-1. Override mappings with the @AttributeOverride and @AssociationOverride annotations
-1. Understand entity listeners and callback methods
-
 ___________________________________________________________________________________
 ##0.Presentacion
 
