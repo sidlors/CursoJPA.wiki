@@ -34,7 +34,14 @@ La mayoría de estas herramientas son frameworks de persistencia que proporciona
 
 ##0.Presentacion Java Persistence API
 
-El API de Persistence Java (JPA) es una especificación independiente de proveedor  para el mapeo de objetos Java a las tablas de bases de datos relacionales. Implementaciones de esta especificación permite a los desarrolladores de aplicaciones abstraer del producto de base de datos específica con la que están trabajando y les permiten implementar operaciones CRUD (crear, leer, actualizar y eliminar) las operaciones de tal manera que el mismo código funciona en diferentes productos de base de datos. Estos marcos no sólo manejan el código que interactúa con la base de datos (el código JDBC), sino también  mapear los tipos de estructuras de datos utilizadas por la aplicación.
+
+El Java Persistence API es la interfaz de gestión de mapeo y persistencia objeto-relacional estándar **desde la plataforma Java EE 5** (JPA 1.0). 
+
+Como parte del esfuerzo de la especificación EJB 3, que es apoyado por todos los principales proveedores de Java. La API de Java Persistence se basa en las ideas de los principales Frameworks y las API de persistencia, como Hibernate, Oracle TopLink, Java Data Objects (JDO), y persistencia gestionada por contenedor. 
+
+JPA proporciona una plataforma en la que se pueden utilizar las implementaciones específicas de los proveedores de persistencia. Una de las principales características de la API de Java Persistence es que cualquier proveedor de persistencia puede ser "enchufado" a la misma ya que El API de Persistence Java ( en adelantate JPA) es una especificación independiente de proveedor  para el mapeo de objetos Java a las tablas de bases de datos relacionales. 
+
+Implementaciones de esta especificación permite a los desarrolladores de aplicaciones abstraer del producto de base de datos específica con la que están trabajando y les permiten implementar operaciones CRUD (crear, leer, actualizar y eliminar) las operaciones de tal manera que el mismo código funciona en diferentes productos de base de datos. Estos marcos no sólo manejan el código que interactúa con la base de datos (el código JDBC), sino también  mapear los tipos de estructuras de datos utilizadas por la aplicación.
 
 Los 3 componentes de JPA son:
 
@@ -44,4 +51,31 @@ Los 3 componentes de JPA son:
 
 * Java Persistence Query Language (JPQL): Como JPA tiene como objetivo abstracto a partir del producto de base de datos específica, el framework también proporciona un langauge consultas dedicado que se puede utilizar en lugar de SQL. Esta traducción de JPQL a SQL permite que las implementaciones del framework de soporte a diferentes dialectos de bases de datos y permite que el desarrollador ejecutar consultas en una base de datos de forma independiente a su vendor.
 
+
+###Historia de JPA
+
+Los *entities beans* definidos en la especificación EJB 2.1 no lograron impresionar a la industria como una solución completa persistencia por varias razones:
+
+* Los beans de entidad son componentes de peso pesado y están estrechamente acoplados al servidor Java EE. Esto los hace menos adecuados que POJOs ligeros, que son más deseables para su reutilización.
+
+* Los beans de entidad son difíciles de desarrollar y desplegar.
+
+* BMP Beans obligan a usar JDBC, mientras que los beans de entidad CMP son altamente dependientes en el servidor Java EE para su configuración y declaración ORM. 
+
+
+Estas restricciones afectarian al rendimiento de la aplicación. Para abordar estas cuestiones, el grupo de expertos de software EJB 3 desarrolló JPA como parte de JSR 220. 
+
+JPA toma prestado las mejores ideas de otras tecnologías de persistencia. Se define un modelo de persistencia estándar para todas las aplicaciones Java. 
+
+###Conclusion:
+
+**JPA puede ser usado como la solución de persistencia para aplicaciones tanto Java SE y Java EE.**
+
+JPA utiliza anotaciones de metadatos y / o archivos XML para configurar el mapeo entre objetos Java en el dominio de aplicación y las tablas en la base de datos relacional. 
+
+**JPA es una solución ORM completa y apoya la herencia y polimorfismo.** 
+
+También define un lenguaje de consulta similar a SQL, JPQL (Java Persistence Query Language), que es diferente de EJB-QL (EJB Query Language), el lenguaje utilizado por los beans de entidad.
+
 ____________________________________________________
+
