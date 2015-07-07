@@ -7,13 +7,6 @@
 1. Define the key concepts of the Java Persistence API (entity, entity manager, and persistence unit)
 
 
-###Introduction to Querying
-
-1. Find an Entity by its primary key
-1. Understand basic Java Persistence API query language queries
-1. Understand native SQL queries
-1. Understand basic Criteria API queries
-
 ###Using the Java Persistence API Query Language
 
 1. Examine the Java Persistence API query language
