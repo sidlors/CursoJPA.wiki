@@ -11,7 +11,7 @@
 
 Objetos:
 
-¿¿¿???
+¿En verdad se necesita aquí una definición de este concepto? :rotating_light: 
 
 
 Entidades (Entities):
