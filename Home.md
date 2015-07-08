@@ -44,13 +44,13 @@ JPA proporciona una plataforma en la que se pueden utilizar las implementaciones
 Implementaciones de esta especificación permite a los desarrolladores de aplicaciones abstraer del producto de base de datos específica con la que están trabajando y les permiten implementar operaciones CRUD (crear, leer, actualizar y eliminar) las operaciones de tal manera que el mismo código funciona en diferentes productos de base de datos. Estos marcos no sólo manejan el código que interactúa con la base de datos (el código JDBC), sino también  mapear los tipos de estructuras de datos utilizadas por la aplicación.
 
 
-[Batoo JPA](https://en.wikipedia.org/wiki/Batoo_JPA)
-[DataNucleus (formerly JPOX)](https://en.wikipedia.org/wiki/DataNucleus)
-[EclipseLink (formerly Oracle TopLink)](https://en.wikipedia.org/wiki/EclipseLink)
-[Kundera](https://github.com/impetus-opensource/Kundera)
-[ObjectDB](https://en.wikipedia.org/wiki/ObjectDB)
-[OpenJPA](https://en.wikipedia.org/wiki/OpenJPA)
-[Versant Corporation JPA (not relational, object database)](https://en.wikipedia.org/wiki/Versant_Corporation)
+* [Batoo JPA](https://en.wikipedia.org/wiki/Batoo_JPA)
+* [DataNucleus (formerly JPOX)](https://en.wikipedia.org/wiki/DataNucleus)
+* [EclipseLink (formerly Oracle TopLink)](https://en.wikipedia.org/wiki/EclipseLink)
+* [Kundera](https://github.com/impetus-opensource/Kundera)
+* [ObjectDB](https://en.wikipedia.org/wiki/ObjectDB)
+* [OpenJPA](https://en.wikipedia.org/wiki/OpenJPA)
+* [Versant Corporation JPA (not relational, object database)](https://en.wikipedia.org/wiki/Versant_Corporation)
 
 Los 3 componentes de JPA son:
 
