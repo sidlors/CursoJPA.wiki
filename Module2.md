@@ -32,7 +32,7 @@ Las clases Entity deben cumplir lo siguiente:
 
 ###2.2 Diferencia entre los campos y propiedades persistentes
 
-Se puede anotar con @Column la propiedad directamente o al metodo getter de la propiedad. ya veremos mas adelante que esto tiene una implicacion al momento de hacer herencia, pues habra algunos campos que no vamos a querer hacer persistir, y para ello usaremos la anotacion @Transiend.
+Se puede anotar con @Column la propiedad directamente o al metodo getter de la propiedad. ya veremos mas adelante que esto tiene una implicacion al momento de hacer herencia, pues habra algunos campos que no vamos a querer hacer persistir, y para ello usaremos la anotacion [@Transiend](#transient).
 
 **Persistence Fields**: La Persistencia accede a las variables de instancia de la clase de Entity directamente en tiempo de ejecución, si la clase de Entity utiliza campos de persistencia es necesario aplicar la anotación de objeto/relacional de las variables de instancia.
 
