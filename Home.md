@@ -32,7 +32,7 @@ Hay muchas herramientas ORM código abierto, incluyendo
 La mayoría de estas herramientas son frameworks de persistencia que proporcionan una capa de abstracción entre la aplicación Java y la base de datos. Un framework persistencia mapea los objetos en el dominio de aplicación a los datos que necesita ser mantenido en una base de datos.
 
 
-##0.Presentacion Java Persistence API
+##1.2 Presentacion Java Persistence API
 
 
 El Java Persistence API es la interfaz de gestión de mapeo y persistencia objeto-relacional estándar **desde la plataforma Java EE 5** (JPA 1.0). 
@@ -42,6 +42,15 @@ Como parte del esfuerzo de la especificación EJB 3, que es apoyado por todos lo
 JPA proporciona una plataforma en la que se pueden utilizar las implementaciones específicas de los proveedores de persistencia. Una de las principales características de la API de Java Persistence es que cualquier proveedor de persistencia puede ser "enchufado" a la misma ya que El API de Persistence Java ( en adelantate JPA) es una especificación independiente de proveedor  para el mapeo de objetos Java a las tablas de bases de datos relacionales. 
 
 Implementaciones de esta especificación permite a los desarrolladores de aplicaciones abstraer del producto de base de datos específica con la que están trabajando y les permiten implementar operaciones CRUD (crear, leer, actualizar y eliminar) las operaciones de tal manera que el mismo código funciona en diferentes productos de base de datos. Estos marcos no sólo manejan el código que interactúa con la base de datos (el código JDBC), sino también  mapear los tipos de estructuras de datos utilizadas por la aplicación.
+
+
+[Batoo JPA](https://en.wikipedia.org/wiki/Batoo_JPA)
+[DataNucleus (formerly JPOX)](https://en.wikipedia.org/wiki/DataNucleus)
+[EclipseLink (formerly Oracle TopLink)](https://en.wikipedia.org/wiki/EclipseLink)
+[Kundera](https://github.com/impetus-opensource/Kundera)
+[ObjectDB](https://en.wikipedia.org/wiki/ObjectDB)
+[OpenJPA](https://en.wikipedia.org/wiki/OpenJPA)
+[Versant Corporation JPA (not relational, object database)](https://en.wikipedia.org/wiki/Versant_Corporation)
 
 Los 3 componentes de JPA son:
 
@@ -78,4 +87,3 @@ JPA utiliza anotaciones de metadatos y / o archivos XML para configurar el mapeo
 También define un lenguaje de consulta similar a SQL, JPQL (Java Persistence Query Language), que es diferente de EJB-QL (EJB Query Language), el lenguaje utilizado por los beans de entidad.
 
 ____________________________________________________
-
