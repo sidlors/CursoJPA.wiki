@@ -1,6 +1,6 @@
 Curso JPA
 
-0. [Overview of the Java Persistence API](Home)
+[Overview of the Java Persistence API](Home)
 
 1. [Introducing the Auction Application](Module1)
 
