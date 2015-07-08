@@ -9,7 +9,7 @@
 
 ___________________________________________________________________________________
 
-###1.1 Lo básico en el ORM (Object Relational Mapping)
+###0.1 Lo básico en el ORM (Object Relational Mapping)
 
 
 
@@ -32,7 +32,7 @@ Hay muchas herramientas ORM código abierto, incluyendo
 La mayoría de estas herramientas son frameworks de persistencia que proporcionan una capa de abstracción entre la aplicación Java y la base de datos. Un framework persistencia mapea los objetos en el dominio de aplicación a los datos que necesita ser mantenido en una base de datos.
 
 
-##1.2 Presentacion Java Persistence API
+##0.2 Presentacion Java Persistence API
 
 
 El Java Persistence API es la interfaz de gestión de mapeo y persistencia objeto-relacional estándar **desde la plataforma Java EE 5** (JPA 1.0). 
@@ -79,7 +79,7 @@ Algunos Vendors que implementan
 * [Hibernate](https://en.wikipedia.org/wiki/Hibernate_(Java))
 
 
-###Historia de JPA
+###0.3 Historia de JPA
 
 Los *entities beans* definidos en la especificación EJB 2.1 no lograron impresionar a la industria como una solución completa persistencia por varias razones:
 
@@ -94,7 +94,7 @@ Estas restricciones afectarian al rendimiento de la aplicación. Para abordar es
 
 JPA toma prestado las mejores ideas de otras tecnologías de persistencia. Se define un modelo de persistencia estándar para todas las aplicaciones Java. 
 
-###Conclusion:
+###0.4 Conclusión:
 
 **JPA puede ser usado como la solución de persistencia para aplicaciones tanto Java SE y Java EE.**
 
@@ -103,5 +103,3 @@ JPA utiliza anotaciones de metadatos y / o archivos XML para configurar el mapeo
 **JPA es una solución ORM completa y apoya la herencia y polimorfismo.** 
 
 También define un lenguaje de consulta similar a SQL, JPQL (Java Persistence Query Language), que es diferente de EJB-QL (EJB Query Language), el lenguaje utilizado por los beans de entidad.
-
-____________________________________________________
