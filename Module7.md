@@ -93,12 +93,12 @@ return em.createQuery(
 
 
 El método createNamedQuery se utiliza para crear consultas estáticas, o consultas que se definen en los metadatos mediante el uso de la anotación @NamedQuery (javax.persistence.NamedQuery). El elemento NamedQuery especifica el nombre de la consulta que se utilizará con el método createNamedQuery. El elemento de consulta NamedQuery es la consulta:
+
 ```java
 @NamedQuery(
     name="findAllCustomersWithName",
     query="SELECT c FROM Customer c WHERE c.name LIKE :custName"
 )
-
 ```
 Here’s an example of createNamedQuery, which uses the @NamedQuery:
 
@@ -116,23 +116,29 @@ Named parameters are query parameters that are prefixed with a colon (:). Named 
 javax.persistence.Query.setParameter(String name, Object value)
 In the following example, the name argument to the findWithName business method is bound to the :custName named parameter in the query by calling Query.setParameter:
 
+```java
 public List findWithName(String name) {
     return em.createQuery(
         "SELECT c FROM Customer c WHERE c.name LIKE :custName")
         .setParameter("custName", name)
         .getResultList();
 }
+```
 Named parameters are case-sensitive and may be used by both dynamic and static queries.
 
 Positional Parameters in Queries
+
 You may use positional parameters instead of named parameters in queries. Positional parameters are prefixed with a question mark (?) followed the numeric position of the parameter in the query. The Query.setParameter(integer position, Object value) method is used to set the parameter values.
 
 In the following example, the findWithName business method is rewritten to use input parameters:
 
+```java
 public List findWithName(String name) {
     return em.createQuery(
         “SELECT c FROM Customer c WHERE c.name LIKE ?1”)
         .setParameter(1, name)
         .getResultList();
 }
+```
+
 Input parameters are numbered starting from 1. Input parameters are case-sensitive, and may be used by both dynamic and static queries.
