@@ -43,6 +43,16 @@ JPA proporciona una plataforma en la que se pueden utilizar las implementaciones
 
 Implementaciones de esta especificación permite a los desarrolladores de aplicaciones abstraer del producto de base de datos específica con la que están trabajando y les permiten implementar operaciones CRUD (crear, leer, actualizar y eliminar) las operaciones de tal manera que el mismo código funciona en diferentes productos de base de datos. Estos marcos no sólo manejan el código que interactúa con la base de datos (el código JDBC), sino también  mapear los tipos de estructuras de datos utilizadas por la aplicación.
 
+Los 3 componentes de JPA son:
+
+*  Entidades(Entities): En las versiones actuales las entidades JPA son POJO's. Las versiones anteriores de JPA se obligados a extender como subclase  de las clases proporcionadas por JPA, pero este enfoque hacía más difíciles realizar pruebas debido a dichas dependecies, las nuevas versiones de JPA no requieren que las entidades sean subclase de alguna clase de Framework.
+
+* Metadatos objeto-relacional: El desarrollador de la aplicación debe proporcionar la asignación entre las clases Java y sus atributos a las tablas y columnas de la base de datos. Esto se puede hacer cualquiera de los archivos de configuración mínimas dedicados o en la versión más reciente también por anotaciones.
+
+* Java Persistence Query Language (JPQL): Como JPA tiene como objetivo abstracto a partir del producto de base de datos específica, el framework también proporciona un langauge consultas dedicado que se puede utilizar en lugar de SQL. Esta traducción de JPQL a SQL permite que las implementaciones del framework de soporte a diferentes dialectos de bases de datos y permite que el desarrollador ejecutar consultas en una base de datos de forma independiente a su vendor.
+
+Algunos Vendors que implementan JPA 2.0
+
 
 * [Batoo JPA](https://en.wikipedia.org/wiki/Batoo_JPA)
 * [DataNucleus (formerly JPOX)](https://en.wikipedia.org/wiki/DataNucleus)
@@ -52,13 +62,21 @@ Implementaciones de esta especificación permite a los desarrolladores de aplica
 * [OpenJPA](https://en.wikipedia.org/wiki/OpenJPA)
 * [Versant Corporation JPA (not relational, object database)](https://en.wikipedia.org/wiki/Versant_Corporation)
 
-Los 3 componentes de JPA son:
 
-*  Entidades(Entities): En las versiones actuales las entidades JPA son POJO's. Las versiones anteriores de JPA se obligados a extender como subclase  de las clases proporcionadas por JPA, pero este enfoque hacía más difíciles realizar pruebas debido a dichas dependecies, las nuevas versiones de JPA no requieren que las entidades sean subclase de alguna clase de Framework.
+>La nueva especificación JPA 2.1 (No es vista en este curso) y sus principales características son:
 
-* Metadatos objeto-relacional: El desarrollador de la aplicación debe proporcionar la asignación entre las clases Java y sus atributos a las tablas y columnas de la base de datos. Esto se puede hacer cualquiera de los archivos de configuración mínimas dedicados o en la versión más reciente también por anotaciones.
+1. Converters - allowing custom code conversions between database and object types.
+1. Criteria Update/Delete - allows bulk updates and deletes through the Criteria API.
+1. Stored Procedures - allows queries to be defined for database stored procedures.
+1. Schema Generation
+1. Entity Graphs - allow partial or specified fetching or merging of objects.
+1. JPQL/Criteria enhancements - arithmetic sub-queries, generic database functions, join ON clause, TREAT option.
 
-* Java Persistence Query Language (JPQL): Como JPA tiene como objetivo abstracto a partir del producto de base de datos específica, el framework también proporciona un langauge consultas dedicado que se puede utilizar en lugar de SQL. Esta traducción de JPQL a SQL permite que las implementaciones del framework de soporte a diferentes dialectos de bases de datos y permite que el desarrollador ejecutar consultas en una base de datos de forma independiente a su vendor.
+Algunos Vendors que implementan 
+
+* [DataNucleus](https://en.wikipedia.org/wiki/DataNucleus)
+* [EclipseLink](https://en.wikipedia.org/wiki/EclipseLink)
+* [Hibernate](https://en.wikipedia.org/wiki/Hibernate_(Java))
 
 
 ###Historia de JPA
