@@ -30,12 +30,14 @@ Las clases de entidad deben cumplir lo siguiente:
 
 ###2.2 Diferencia entre los campos y propiedades persistentes
 
-**Persistence Fields**: La Persistencia accede a las variables de instancia de la clase de entidad directamente en tiempo de ejecución, si la clase de entidad utiliza campos de persistencia es necesario aplicar la anotacion de objeto/relacional de las variables de instancia.
+Se puede anotar con @Column la propiedad directamente o al metodo getter de la propiedad. ya veremos mas adelante que esto tiene una implicacion al momento de hacer herencia, pues habra algunos campos que no vamos a querer hacer persistir, y para ello usaremos la anotacion @Transiend.
+
+**Persistence Fields**: La Persistencia accede a las variables de instancia de la clase de entidad directamente en tiempo de ejecución, si la clase de entidad utiliza campos de persistencia es necesario aplicar la anotación de objeto/relacional de las variables de instancia.
 
 **Persistent Properties**: La clase Entidad debe seguir las convenciones de los métodos JavaBeans, es decir las propiedades de la clase deben tener sus métodos getters y settters respecticamente, en caso de una propiedad booleana puede usar la propiedad en lugar de getProperty.
 
 
-###2.3 Identificar y usar comunes anotaciones Java Persistence API
+###2.3 Identificar y usar anotaciones comunes JPA
 
 JPA utiliza muchas interfaces y tipos de anotaciones definidas en el paquete javax.persistence. JPA utiliza clases de entidad que se asignan a las tablas en la base de datos. Estas clases de entidad se definen mediante las anotaciones JPA. muestra la clase de entidad llamada Empleado que se corresponde con la tabla EMPLOYEE en la base de datos de aplicaciones de ejemplo.
 
