@@ -45,44 +45,46 @@ Clase Employee entity:
 @Entity
 @Table(name = "employee")
 @NamedQueries(
-{@NamedQuery(name = "Employee.findByEmpId", query = "SELECT e FROM Employee e WHERE e.empId = :empId"),      @NamedQuery(name = "Employee.findByEmpFirstname", query = "SELECT e FROM Employee e WHERE e.empFirstname = :empFirstname"), 
-@NamedQuery(name = "Employee.findByEmpLastname", query = "SELECT e FROM Employee e WHERE e.empLastname = :empLastname")})
+{@NamedQuery(name = "Employee.findByEmpId", query = "SELECT e FROM Employee e WHERE e.empId = :empId"),
+@NamedQuery(name = "Employee.findByEmpFirstname", query = "SELECT e FROM Employee e WHERE e.empFirstname =:empFirstname"),
+@NamedQuery(name = "Employee.findByEmpLastname", query = "SELECT e FROM Employee e WHERE e.empLastname =:empLastname")})
 public class Employee implements Serializable {
-        @Id
-      @Column(name = "emp_id", nullable = false)
+  @Id
+  @Column(name = "emp_id", nullable = false)
   private Integer empId;
   @Column(name = "emp_firstname", nullable = false)
   private String empFirstname;
   @Column(name = "emp_lastname", nullable = false)
   private String empLastname;
 
-public Employee() {    }
-public Employee(Integer empId) {
+  public Employee() {    }
+  public Employee(Integer empId) {
         this.empId = empId;
-}
-public Employee(Integer empId, String empFirstname, String empLastname) {
-   this.empId = empId;
+  }
+  public Employee(Integer empId, String empFirstname, String empLastname) {
+        this.empId = empId;
         this.empFirstname = empFirstname;
         this.empLastname = empLastname;
-}
-public Integer getEmpId() {
+  }
+  
+  public Integer getEmpId() {
         return empId;
       }
-      public void setEmpId(Integer empId) {
+  public void setEmpId(Integer empId) {
         this.empId = empId;
-      }
-      public String getEmpFirstname() {
+  }
+  public String getEmpFirstname() {
         return empFirstname;
-}
-      public void setEmpFirstname(String empFirstname) {
+  }
+  public void setEmpFirstname(String empFirstname) {
         this.empFirstname = empFirstname;
-}
-      public String getEmpLastname() {
+  }
+  public String getEmpLastname() {
         return empLastname;
-}
-public void setEmpLastname(String empLastname) {
+  }
+  public void setEmpLastname(String empLastname) {
         this.empLastname = empLastname;
-}
+  }
 /****
 *override equals, hashcode and toString methods
 *using @Override annotation
